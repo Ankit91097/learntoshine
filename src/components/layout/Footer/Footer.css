@@ -1,0 +1,236 @@
+/* =========================================================
+   SITE FOOTER (FULL WIDTH DARK THEME)
+   ========================================================= */
+
+.site-footer {
+  width: 100%;
+  background-color: #171027;
+  color: #FFFFFF;
+  padding-top: 80px;
+  padding-bottom: 48px;
+  position: relative;
+  overflow: hidden;
+  font-family: var(--font-family-base);
+}
+
+.footer-container {
+  width: min(calc(100% - (var(--container-gutter) * 2)), var(--max-content-width));
+  margin: 0 auto;
+}
+
+/* Top 4-Column Grid */
+.footer-top-grid {
+  display: grid;
+  grid-template-columns: minmax(300px, 420px) repeat(3, minmax(140px, 1fr));
+  gap: clamp(40px, 5vw, 80px);
+  margin-bottom: 56px;
+  align-items: start;
+}
+
+/* Company Column */
+.footer-company-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.footer-logo-img {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-brand-name {
+  font-size: 17px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.015em;
+}
+
+.footer-company-desc {
+  font-size: 14px;
+  line-height: 1.68;
+  color: #B3ADC2;
+  margin: 0 0 26px 0;
+  max-width: 310px;
+  font-weight: 450;
+}
+
+/* Social Media Icons */
+.footer-social-links {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-social-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #D4CEE2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background-color 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+
+.footer-social-btn:hover {
+  background-color: var(--color-primary);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Navigation Columns */
+.footer-nav-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-col-heading {
+  font-size: 13px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin: 6px 0 24px 0;
+}
+
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer-nav-link {
+  font-size: 14.5px;
+  color: #B3ADC2;
+  text-decoration: none;
+  font-weight: 450;
+  transition: color 0.15s ease, transform 0.15s ease;
+  display: inline-block;
+}
+
+.footer-nav-link:hover {
+  color: #FFFFFF;
+  transform: translateX(3px);
+}
+
+/* Horizontal Dividers */
+.footer-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Middle Contact Information Row */
+.footer-contact-row {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  padding: 26px 0;
+  flex-wrap: wrap;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #B3ADC2;
+  font-weight: 450;
+}
+
+.footer-contact-link {
+  color: #B3ADC2;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s ease;
+}
+
+.footer-contact-link:hover {
+  color: #FFFFFF;
+}
+
+.footer-contact-text {
+  color: #B3ADC2;
+  text-decoration: none;
+}
+
+.footer-contact-text:hover {
+  color: #FFFFFF;
+}
+
+/* Bottom Legal / Copyright Row */
+.footer-bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 28px;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.footer-copyright {
+  font-size: 13px;
+  color: #8F88A0;
+  margin: 0;
+  font-weight: 400;
+}
+
+.footer-legal-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.footer-legal-link {
+  font-size: 13px;
+  color: #8F88A0;
+  text-decoration: none;
+  font-weight: 400;
+  transition: color 0.15s ease;
+}
+
+.footer-legal-link:hover {
+  color: #FFFFFF;
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .footer-top-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+
+  .footer-company-col {
+    grid-column: 1 / -1;
+  }
+
+  .footer-contact-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .footer-bottom-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .site-footer {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+}

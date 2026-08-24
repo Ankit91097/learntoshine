@@ -1,0 +1,244 @@
+/* =========================================================
+   BRIGHTEN YOUR FUTURE SECTION
+   ========================================================= */
+
+.brighten-section {
+  width: 100%;
+  background-color: #FEFCF4;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+/* Bottom Decorative Scalloped Wave */
+.brighten-wave-bottom {
+  width: 100%;
+  height: 28px;
+  line-height: 0;
+  display: block;
+  z-index: 2;
+  margin-top: 20px;
+}
+
+.brighten-wave-bottom .brighten-wave-svg {
+  width: 100%;
+  height: 28px;
+  display: block;
+}
+
+/* Content Container (Matching Hero & Navbar width) */
+.brighten-container {
+  width: min(calc(100% - (var(--container-gutter) * 2)), var(--max-content-width));
+  margin: 0 auto;
+  padding-top: 72px;
+  padding-bottom: 72px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Top Two-Column Row: Large Heading & Lightbulb */
+.brighten-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  margin-bottom: 72px;
+}
+
+.brighten-heading-col {
+  flex: 1;
+}
+
+.brighten-main-heading {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(10px, 1.2vw, 20px);
+  margin: 0;
+  font-family: var(--font-family-base);
+}
+
+.brighten-word-dark {
+  font-family: var(--font-family-base);
+  font-size: clamp(64px, 6vw, 98px);
+  font-weight: 300;
+  color: #18181B;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  line-height: 0.96;
+}
+
+.brighten-word-script {
+  font-family: 'Kaushan Script', cursive;
+  font-size: clamp(74px, 7vw, 114px);
+  font-weight: 400;
+  color: var(--color-primary);
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  transform: rotate(-1.5deg);
+  transform-origin: left center;
+}
+
+/* Lightbulb Illustration */
+.brighten-illustration-col {
+  flex: 0 0 clamp(300px, 26vw, 460px);
+  max-width: 480px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.brighten-bulb-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.brighten-bulb-img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+/* Cards Grid (4 Cards in a Row) */
+.brighten-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(16px, 1.8vw, 28px);
+  width: 100%;
+}
+
+.brighten-card {
+  min-height: clamp(340px, 24vw, 385px);
+  border-radius: 22px;
+  padding: clamp(32px, 2.2vw, 38px) clamp(24px, 1.8vw, 30px) clamp(28px, 2vw, 34px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.025);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease;
+}
+
+.brighten-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 34px -6px rgba(0, 0, 0, 0.09);
+}
+
+.brighten-card-icon-wrapper {
+  color: #18181B;
+  display: flex;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.brighten-card-bottom {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.brighten-card-number {
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  font-weight: 700;
+  color: #18181B;
+  margin-bottom: 10px;
+  letter-spacing: -0.01em;
+}
+
+.brighten-card-title {
+  font-family: var(--font-family-base);
+  font-size: clamp(20px, 1.35vw, 23px);
+  font-weight: 600;
+  color: #18181B;
+  line-height: 1.15;
+  margin: 0 0 14px 0;
+  letter-spacing: -0.02em;
+}
+
+.brighten-title-line {
+  display: block;
+}
+
+.brighten-card-desc {
+  font-family: var(--font-family-base);
+  font-size: clamp(12.5px, 0.85vw, 14px);
+  color: #27272A;
+  line-height: 1.48;
+  margin: 0;
+  font-weight: 400;
+}
+
+.brighten-desc-line {
+  display: block;
+}
+
+/* Card 02 Circular Arrow Button */
+.brighten-card-arrow-btn {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #18181B;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.brighten-card-arrow-btn:hover {
+  background-color: rgba(24, 24, 27, 0.08);
+  transform: scale(1.08);
+}
+
+/* Responsive Styles */
+@media (max-width: 1100px) {
+  .brighten-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .brighten-illustration-col {
+    flex: 0 0 280px;
+  }
+}
+
+@media (max-width: 768px) {
+  .brighten-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 32px;
+    margin-bottom: 40px;
+  }
+
+  .brighten-illustration-col {
+    align-self: center;
+    max-width: 280px;
+  }
+
+  .brighten-container {
+    padding-top: 50px;
+    padding-bottom: 56px;
+  }
+}
+
+@media (max-width: 540px) {
+  .brighten-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .brighten-card {
+    min-height: 280px;
+    padding: 28px 22px;
+  }
+}

@@ -1,0 +1,332 @@
+.home-page {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.hero-section {
+  position: relative;
+  width: 100%;
+  background: var(--bg-hero);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.hero-main-container {
+  width: min(calc(100% - (var(--container-gutter) * 2)), var(--max-content-width));
+  margin: 0 auto;
+  padding-top: 90px;
+  padding-bottom: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 52px;
+}
+
+/* ================= Left Column ================= */
+.hero-content-col {
+  flex: 1 1 auto;
+  max-width: 740px;
+}
+
+/* Top Pill Badge */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ede8f8;
+  padding: 6px 18px 6px 7px;
+  border-radius: 9999px;
+  margin-bottom: 22px;
+}
+
+.hero-badge-star-icon {
+  width: 22px;
+  height: 22px;
+  background-color: #3b0764;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.hero-badge-text {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #3b0764;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+/* Headings */
+.hero-heading {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(40px, 3.2vw, 54px);
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: -0.03em;
+  margin-bottom: 22px;
+}
+
+.hero-heading-dark {
+  color: var(--color-heading-dark);
+  display: block;
+  white-space: nowrap;
+}
+
+.hero-heading-purple {
+  color: var(--color-primary);
+  display: block;
+  white-space: nowrap;
+}
+
+/* Description */
+.hero-description {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 19.5px;
+  line-height: 1.72;
+  font-weight: 450;
+  color: #4b5563;
+  letter-spacing: -0.01em;
+  max-width: 640px;
+  margin-bottom: 34px;
+}
+
+/* CTA Buttons */
+.hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 36px;
+}
+
+.hero-cta-book {
+  min-width: 160px;
+  height: 56px;
+}
+
+.hero-cta-courses {
+  min-width: 175px;
+  height: 56px;
+}
+
+/* Trust Indicators */
+.hero-trust-indicators {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.trust-indicator-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #374151;
+}
+
+.trust-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ================= Right Column (Image Composition) ================= */
+.hero-image-col {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-composition-wrapper {
+  position: relative;
+  width: 620px;
+  height: 495px;
+}
+
+/* Top Small Image */
+.hero-img-top {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 225px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: var(--shadow-small-card);
+}
+
+/* Main Student Image */
+.hero-img-main {
+  position: absolute;
+  top: 0px;
+  left: 0;
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 34px;
+  box-shadow: var(--shadow-card);
+}
+
+/* Tall Right Image */
+.hero-img-tall {
+  position: absolute;
+  top: 128px;
+  right: 0;
+  width: 225px;
+  height: 355px;
+  object-fit: cover;
+  border-radius: 26px;
+  box-shadow: var(--shadow-card);
+}
+
+/* Rating Floating Badge */
+.hero-rating-badge {
+  position: absolute;
+  bottom: 64px;
+  left: 80px;
+  background-color: var(--color-white);
+  border-radius: 36px;
+  padding: 8px 18px 8px 12px;
+  box-shadow: var(--shadow-rating);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  z-index: 5;
+}
+
+.rating-avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.rating-avatar-img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--color-white);
+  object-fit: cover;
+  margin-left: -8px;
+}
+
+.rating-avatar-img:first-child {
+  margin-left: 0;
+}
+
+.rating-avatar-count {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #1e293b;
+  color: var(--color-white);
+  font-size: 10.5px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-white);
+  margin-left: -8px;
+}
+
+.rating-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.rating-score-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating-number {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: var(--color-heading-dark);
+  line-height: 1;
+}
+
+.rating-star-icon {
+  color: var(--color-star-yellow);
+  font-size: 13.5px;
+  line-height: 1;
+}
+
+.rating-label {
+  font-size: 8.5px;
+  font-weight: 700;
+  color: var(--color-text-subtle);
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  margin-top: 2px;
+  line-height: 1;
+}
+
+/* ================= Statistics Bar ================= */
+.hero-stats-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 55px;
+  z-index: 2;
+}
+
+.hero-stats-container {
+  width: min(calc(100% - (var(--container-gutter) * 2)), var(--max-content-width));
+  margin: 0 auto;
+  background-color: var(--color-white);
+  border-radius: 30px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.035);
+  padding: 34px 64px;
+  min-height: 106px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-item {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-primary);
+  letter-spacing: -0.025em;
+}
+
+.stat-label {
+  font-size: 16.5px;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.stat-separator-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-purple-dot);
+}
+
+/* ================= Bottom Scallop Wave ================= */
+.hero-bottom-wave {
+  width: 100%;
+  line-height: 0;
+  display: block;
+  margin-top: -1px;
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+}
+
+.hero-bottom-wave .hero-wave-svg {
+  width: 100%;
+  height: 28px;
+  display: block;
+}

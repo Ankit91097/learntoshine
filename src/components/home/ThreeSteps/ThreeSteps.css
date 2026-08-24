@@ -1,0 +1,193 @@
+/* =========================================================
+   START LEARNING IN THREE SIMPLE STEPS SECTION
+   ========================================================= */
+
+.three-steps-section {
+  width: 100%;
+  background: 
+    radial-gradient(ellipse 65% 55% at 15% 25%, rgba(243, 230, 255, 0.8) 0%, transparent 65%),
+    radial-gradient(ellipse 60% 50% at 85% 75%, rgba(230, 240, 255, 0.7) 0%, transparent 65%),
+    #FAF9FD;
+  position: relative;
+  overflow: hidden;
+  padding-top: 110px;
+  padding-bottom: 120px;
+}
+
+/* Faint Background Doodles */
+.three-steps-bg-doodles {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.doodle-top-left {
+  position: absolute;
+  top: 24px;
+  left: 6%;
+  transform: rotate(-12deg);
+}
+
+.doodle-top-center {
+  position: absolute;
+  top: 35px;
+  left: 45%;
+}
+
+.doodle-bottom-right {
+  position: absolute;
+  bottom: 20px;
+  right: 5%;
+  transform: rotate(15deg);
+}
+
+/* Container */
+.three-steps-container {
+  width: min(calc(100% - (var(--container-gutter) * 2)), var(--max-content-width));
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Left Column: Heading */
+.three-steps-left-col {
+  flex: 1 1 420px;
+  max-width: 520px;
+}
+
+.three-steps-heading {
+  font-family: var(--font-family-base);
+  font-size: clamp(44px, 3.8vw, 62px);
+  font-weight: 800;
+  color: var(--color-heading-dark);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.three-steps-heading-line {
+  display: block;
+}
+
+.three-steps-purple-word {
+  color: var(--color-primary);
+}
+
+/* Center Purple Dot */
+.three-steps-center-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  flex-shrink: 0;
+  margin: 0 24px;
+  box-shadow: 0 0 16px rgba(119, 39, 155, 0.35);
+}
+
+/* Right Column: Three Steps Stack */
+.three-steps-right-col {
+  flex: 1 1 540px;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Highlighted Step 02 Card */
+.three-steps-card-highlighted {
+  background-color: #FFFFFF;
+  border-radius: 32px;
+  padding: 28px 36px;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  box-shadow: 
+    0 16px 36px -4px rgba(119, 39, 155, 0.08),
+    0 4px 14px rgba(0, 0, 0, 0.03);
+  width: 100%;
+}
+
+/* Plain Steps 01 & 03 */
+.three-steps-item-plain {
+  padding: 10px 36px;
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  width: 100%;
+}
+
+/* Step Number Circle */
+.step-num-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1.5px solid #D1D5DB;
+  background-color: #FFFFFF;
+  color: #18181B;
+  font-family: var(--font-family-base);
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+}
+
+/* Step Text Content */
+.step-text-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.step-title {
+  font-family: var(--font-family-base);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--color-heading-dark);
+  letter-spacing: -0.02em;
+  margin: 0 0 8px 0;
+}
+
+.step-description {
+  font-family: var(--font-family-base);
+  font-size: 14.5px;
+  line-height: 1.62;
+  color: #4B5563;
+  margin: 0;
+  font-weight: 450;
+  max-width: 460px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .three-steps-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+  }
+
+  .three-steps-center-dot {
+    display: none;
+  }
+
+  .three-steps-right-col {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .three-steps-card-highlighted,
+  .three-steps-item-plain {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
